@@ -35,3 +35,23 @@
 #   a == b: False
 
 # Решение
+
+n = int(input("Количество чисел: "))
+a = []
+
+for i in range(n):
+    a.append(int(input("Число: ")))
+
+b = a.copy()
+c = a
+
+print("a == b:", a == b)
+print("a is b:", a is b)
+print("a is c:", a is c)
+
+new_number = int(input("Новое число: "))
+c.append(new_number)
+
+print("a:", a)
+print("b:", b)
+print("a == b:", a == b)
