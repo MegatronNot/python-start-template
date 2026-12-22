@@ -30,3 +30,10 @@
 #   [7, 7, 7]
 
 # Решение
+
+orders = []
+
+for i in range(6):
+    orders.append(int(input("Номер заказа: ")))
+
+print(orders[:3])
