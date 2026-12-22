@@ -26,3 +26,13 @@
 #   [5, 5, 5, 5]
 
 # Решение
+
+scores = []
+
+for i in range(4):
+    scores.append(int(input("Баллы: ")))
+
+for i in range(len(scores)):
+    scores[i] += 5
+
+print(scores)
