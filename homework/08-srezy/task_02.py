@@ -30,3 +30,10 @@
 #   [1, 1]
 
 # Решение
+
+values = []
+
+for i in range(6):
+    values.append(int(input("Показание датчика: ")))
+
+print(values[-2:])
