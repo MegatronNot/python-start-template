@@ -33,3 +33,15 @@
 #   Отрицательных нет
 
 # Решение
+n = int(input("Количество чисел: "))
+result = None
+
+for i in range(n):
+    number = int(input("Число: "))
+    if number < 0 and result is None:
+        result = number
+
+if result is None:
+    print("Отрицательных нет")
+else:
+    print("Первое отрицательное:", result)
