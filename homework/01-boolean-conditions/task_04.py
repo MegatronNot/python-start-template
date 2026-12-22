@@ -44,3 +44,13 @@
 #     Позвонить покупателю: False
 
 # Решение
+
+paid = input("Заказ оплачен (да/нет): ")
+available = input("Товар есть (да/нет): ")
+address = input("Адрес указан (да/нет): ")
+
+can_send = paid == "да" and available == "да" and address == "да"
+call_customer = paid == "да" and address == "нет"
+
+print("Можно отправлять:", can_send)
+print("Позвонить покупателю:", call_customer)
