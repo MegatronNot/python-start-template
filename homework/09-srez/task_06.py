@@ -29,3 +29,11 @@
 #   С конца:
 
 # Решение
+
+training = input("Тренировки: ")
+
+every_second = slice(None, None, 2)
+reverse = slice(None, None, -1)
+
+print("Через день:", training[every_second])
+print("С конца:", training[reverse])
