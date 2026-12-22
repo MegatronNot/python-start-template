@@ -35,3 +35,14 @@
 #   Пустых позиций нет
 
 # Решение
+n = int(input("Количество позиций: "))
+found = False
+
+for i in range(1, n + 1):
+    stock = int(input("Остаток: "))
+    if stock == 0:
+        print(i)
+        found = True
+
+if not found:
+    print("Пустых позиций нет")
