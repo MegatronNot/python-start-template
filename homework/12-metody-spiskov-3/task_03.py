@@ -25,3 +25,12 @@
 #   [70]
 
 # Решение
+
+n = int(input("Количество кругов: "))
+times = []
+
+for i in range(n):
+    times.append(int(input("Время круга: ")))
+
+times.reverse()
+print(times)
