@@ -41,3 +41,16 @@
 #   Дней роста: 0
 
 # Решение
+
+sales = []
+
+for i in range(6):
+    sales.append(int(input("Продажи за день: ")))
+
+count = 0
+
+for index in range(1, len(sales)):
+    if sales[index] > sales[index - 1]:
+        count += 1
+
+print("Дней роста:", count)
