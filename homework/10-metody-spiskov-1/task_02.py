@@ -20,3 +20,11 @@
 #   [1, 1041, 1042, 1043]
 
 # Решение
+
+orders = [1041, 1042, 1043]
+
+urgent = int(input("Номер срочного заказа: "))
+
+orders.insert(0, urgent)
+
+print(orders)
