@@ -41,3 +41,16 @@
 #   Повторов подряд: 5
 
 # Решение
+
+requests = []
+
+for i in range(6):
+    requests.append(int(input("Номер запроса: ")))
+
+count = 0
+
+for i in range(len(requests) - 1):
+    if requests[i] == requests[i + 1]:
+        count += 1
+
+print("Повторов подряд:", count)
