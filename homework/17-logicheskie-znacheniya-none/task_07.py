@@ -30,3 +30,13 @@
 #   Обычная очередь
 
 # Решение
+n = int(input("Количество заказов: "))
+marks = []
+
+for i in range(n):
+    marks.append(input("Пометка: "))
+
+if marks and marks[0] == "срочно":
+    print("Начать со срочного")
+else:
+    print("Обычная очередь")
