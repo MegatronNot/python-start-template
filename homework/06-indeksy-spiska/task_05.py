@@ -30,3 +30,16 @@
 #   Сумма: 3
 
 # Решение
+
+revenues = []
+
+for i in range(6):
+    revenues.append(int(input("Выручка: ")))
+
+total = 0
+
+for i in range(len(revenues)):
+    if i % 2 == 0:
+        total += revenues[i]
+
+print("Сумма:", total)
