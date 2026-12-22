@@ -28,3 +28,12 @@
 #   Заполнено: 0
 
 # Решение
+n = int(input("Количество строк: "))
+count = 0
+
+for i in range(n):
+    line = input("Строка: ")
+    if line:
+        count += 1
+
+print("Заполнено:", count)
