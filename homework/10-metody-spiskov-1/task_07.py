@@ -39,3 +39,20 @@
 #   Всего: 1
 
 # Решение
+
+n1 = int(input("Количество изделий первого филиала: "))
+branch1 = []
+
+for i in range(n1):
+    branch1.append(int(input("Артикул: ")))
+
+n2 = int(input("Количество изделий второго филиала: "))
+branch2 = []
+
+for i in range(n2):
+    branch2.append(int(input("Артикул: ")))
+
+branch1.extend(branch2)
+
+print(branch1)
+print("Всего:", len(branch1))
