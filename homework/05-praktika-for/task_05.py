@@ -33,3 +33,14 @@
 #   Сумма чётных: 0
 
 # Решение
+
+n = int(input("Количество заказов: "))
+total = 0
+
+for i in range(n):
+    amount = int(input("Сумма заказа: "))
+
+    if amount % 2 == 0:
+        total += amount
+
+print("Сумма чётных:", total)
