@@ -34,3 +34,19 @@
 #   Заказы совпадают
 
 # Решение
+
+n = int(input("Количество позиций: "))
+
+order1 = []
+order2 = []
+
+for i in range(n):
+    order1.append(input("Позиция первого заказа: "))
+
+for i in range(n):
+    order2.append(input("Позиция второго заказа: "))
+
+if order1 == order2:
+    print("Заказы совпадают")
+else:
+    print("Заказы разные")
