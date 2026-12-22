@@ -30,3 +30,16 @@
 #   Сидоров: 2
 
 # Решение
+
+n = int(input("Количество студентов: "))
+surnames = []
+grades = []
+
+for i in range(n):
+    surnames.append(input("Фамилия: "))
+
+for i in range(n):
+    grades.append(int(input("Оценка: ")))
+
+for surname, grade in zip(surnames, grades):
+    print(f"{surname}: {grade}")
