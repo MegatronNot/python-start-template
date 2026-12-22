@@ -32,3 +32,13 @@
 #   []
 
 # Решение
+
+n = int(input("Количество показаний: "))
+values = []
+
+for i in range(n):
+    values.append(int(input("Показание: ")))
+
+values.sort()
+
+print(values)
