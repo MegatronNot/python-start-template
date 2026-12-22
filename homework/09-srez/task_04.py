@@ -26,3 +26,11 @@
 #   Призёры: XYZ
 
 # Решение
+
+results = input("Результаты забега: ")
+
+part = slice(3)
+
+prize_winners = results[part]
+
+print("Призёры:", prize_winners)
