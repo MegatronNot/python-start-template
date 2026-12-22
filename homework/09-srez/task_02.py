@@ -24,3 +24,13 @@
 #   Цвет: WHT
 
 # Решение
+
+article = input("Артикул: ")
+
+kind = article[0:2]
+number = article[3:7]
+color = article[8:11]
+
+print("Вид:", kind)
+print("Номер:", number)
+print("Цвет:", color)
