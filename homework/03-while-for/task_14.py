@@ -47,3 +47,22 @@
 #     Среднее: 7.00
 
 # Решение
+
+n = int(input("Число показаний: "))
+
+total = 0
+
+for i in range(n):
+    temperature = int(input("Показание, °C: "))
+
+    if i == 0:
+        minimum = temperature
+    elif temperature < minimum:
+        minimum = temperature
+
+    total += temperature
+
+average = total / n
+
+print("Минимум:", minimum)
+print(f"Среднее: {average:.2f}")
