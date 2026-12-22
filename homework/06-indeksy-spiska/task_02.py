@@ -32,3 +32,11 @@
 #   3: 5
 
 # Решение
+
+values = []
+
+for i in range(4):
+    values.append(int(input("Показание счётчика: ")))
+
+for i in range(len(values)):
+    print(f"{i}: {values[i]}")
