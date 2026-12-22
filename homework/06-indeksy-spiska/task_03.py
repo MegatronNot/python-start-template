@@ -36,3 +36,11 @@
 #   7
 
 # Решение
+
+prices = []
+
+for i in range(5):
+    prices.append(int(input("Цена: ")))
+
+for i in range(len(prices) - 1, -1, -1):
+    print(prices[i])
