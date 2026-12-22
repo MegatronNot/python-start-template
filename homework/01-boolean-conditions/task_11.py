@@ -49,3 +49,13 @@
 #     False
 
 # Решение
+
+cash1 = input("Касса 1 открыта (да/нет): ") == "да"
+cash2 = input("Касса 2 открыта (да/нет): ") == "да"
+cash3 = input("Касса 3 открыта (да/нет): ") == "да"
+
+result = (cash1 and not cash2 and not cash3) or \
+         (not cash1 and cash2 and not cash3) or \
+         (not cash1 and not cash2 and cash3)
+
+print(result)
