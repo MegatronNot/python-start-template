@@ -32,3 +32,12 @@
 #   
 
 # Решение
+
+n = int(input("Количество записей: "))
+journal = []
+
+for i in range(n):
+    journal.append(input("Запись: "))
+
+for record in reversed(journal):
+    print(record)
