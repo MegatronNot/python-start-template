@@ -26,3 +26,14 @@
 #   []
 
 # Решение
+
+n = int(input("Количество ответов: "))
+answers = []
+
+for i in range(n):
+    answers.append(input("Ответ: "))
+
+removed = answers.pop()
+
+print("Убран:", removed)
+print(answers)
