@@ -43,3 +43,15 @@
 #   ['а', 'в']
 
 # Решение
+
+n = int(input("Количество записей: "))
+journal = []
+
+for i in range(n):
+    journal.append(input("Запись: "))
+
+first = int(input("Первая запись: "))
+last = int(input("Последняя запись: "))
+
+del journal[first - 1:last]
+print(journal)
