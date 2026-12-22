@@ -33,3 +33,12 @@
 #   Закончилось позиций: 0
 
 # Решение
+n = int(input("Количество позиций: "))
+count = 0
+
+for i in range(n):
+    amount = int(input("Остаток: "))
+    if not amount:
+        count += 1
+
+print("Закончилось позиций:", count)
