@@ -41,3 +41,10 @@
 #     True
 
 # Решение
+
+price1 = int(input("Цена первого товара, руб.: "))
+price2 = int(input("Цена второго товара, руб.: "))
+
+coupon = (price1 > 1000 and price2 <= 1000) or (price2 > 1000 and price1 <= 1000)
+
+print(coupon)
