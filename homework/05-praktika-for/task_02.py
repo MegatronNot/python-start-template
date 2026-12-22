@@ -30,3 +30,12 @@
 #   Итого в 1 раз
 
 # Решение
+
+n = int(input("Количество этапов: "))
+product = 1
+
+for i in range(n):
+    coefficient = int(input("Коэффициент роста: "))
+    product *= coefficient
+
+print("Итого в", product, "раз")
