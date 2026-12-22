@@ -26,3 +26,14 @@
 #   []
 
 # Решение
+
+n = int(input("Количество клиентов: "))
+queue = []
+
+for i in range(n):
+    queue.append(input("Талон: "))
+
+called = queue.pop(0)
+
+print("Вызван:", called)
+print(queue)
