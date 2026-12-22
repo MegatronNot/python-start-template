@@ -26,3 +26,9 @@
 #   Комментарий: 0
 
 # Решение
+comment = input("Комментарий: ")
+
+if comment:
+    print("Комментарий:", comment)
+else:
+    print("Без комментария")
