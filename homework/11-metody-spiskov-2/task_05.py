@@ -24,3 +24,19 @@
 #   []
 
 # Решение
+
+cart = []
+
+while True:
+    product = input("Товар: ")
+
+    if product == "конец":
+        break
+
+    cart.append(product)
+
+print(cart)
+
+cart.clear()
+
+print(cart)
