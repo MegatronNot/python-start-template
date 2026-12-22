@@ -46,3 +46,19 @@
 #   [70]
 
 # Решение
+n = int(input("Количество цен: "))
+prices = []
+
+for i in range(n):
+    prices.append(int(input("Цена: ")))
+
+new_price = int(input("Новая цена: "))
+
+position = 0
+
+while position < len(prices) and prices[position] < new_price:
+    position += 1
+
+prices.insert(position, new_price)
+
+print(prices)
