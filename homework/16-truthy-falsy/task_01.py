@@ -29,3 +29,13 @@
 #   Очередь пуста
 
 # Решение
+n = int(input("Количество клиентов: "))
+queue = []
+
+for i in range(n):
+    queue.append(input("Имя: "))
+
+if queue:
+    print("Первым обслужат:", queue[0])
+else:
+    print("Очередь пуста")
