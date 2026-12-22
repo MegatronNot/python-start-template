@@ -34,3 +34,14 @@
 #   Пятёрок: 0
 
 # Решение
+
+n = int(input("Количество оценок: "))
+count = 0
+
+for i in range(n):
+    grade = int(input("Оценка: "))
+
+    if grade == 5:
+        count += 1
+
+print("Пятёрок:", count)
