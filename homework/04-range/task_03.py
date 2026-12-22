@@ -32,3 +32,11 @@
 #   [10, 20, 30]
 
 # Решение
+
+start = int(input("Начало: "))
+end = int(input("Граница: "))
+step = int(input("Шаг: "))
+
+marks = list(range(start, end, step))
+
+print(marks)
